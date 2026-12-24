@@ -24,7 +24,7 @@ Jeder Beitrag muss die 10 Kern-Invarianten des Projekts wahren:
 | `INV-PLAT-07` | Plattform-Parität | Standardisierte 8-Punkte Smoke-Suites für Linux und macOS. |
 | `INV-STORE-08` | Windows Store / MSIX Staging | Gültiges AppxManifest (`Geiger.ProSync`), Policy 10.1.3 konforme Metadaten und Kachel-Assets. |
 | `INV-DOCS-09` | Trilinguale 18-Punkte-Parität | Symmetrische 18 Abschnitte mit dualen Ankern (`sec-01`..`sec-18`) in DE, EN und ES. |
-| `INV-SLA-10` | Open-Source-Governance & SLA | MIT-Lizenz, § 521 BGB Gefälligkeitsrecht, verbindliche 48h Security Response SLA. |
+| `INV-SLA-10` | Open-Source-Governance & SLA | MIT-Lizenz, § 521 BGB Gefälligkeitsrecht, angestrebte 48h Security Response SLA. |
 
 ### 2. Plan D Local Development Workflow
 
@@ -56,12 +56,9 @@ Die Bereitstellung dieser Software erfolgt unentgeltlich im Sinne des deutschen 
 ### 6. Sicherheitsrichtlinie & 48h Response SLA
 
 Sicherheitsrelevante Schwachstellen bitte vertraulich melden an:
-- `security@file-bricks.org`
-- `security@open-bricks.org`
-- `support@lukasgeiger.com`
-- `lukas@open-bricks.org`
+- `kontakt@lukas-geiger-ai.de`
 
-Wir verpflichten uns zu einer ersten Reaktionszeit innerhalb von **48 Stunden** und einem Triage-Bericht innerhalb von 5 Tagen.
+Wir streben nach einer ersten Reaktionszeit innerhalb von **48 Stunden** und einem Triage-Bericht innerhalb von 5 Tagen.
 
 ---
 
@@ -85,7 +82,7 @@ All contributions must strictly respect the project's 10 core invariants:
 | `INV-PLAT-07` | Cross-Platform Parity | Standardized 8-point platform smoke suites for Linux and macOS. |
 | `INV-STORE-08` | Windows Store / MSIX Staging | Valid AppxManifest (`Geiger.ProSync`), Policy 10.1.3 compliant metadata and tile assets. |
 | `INV-DOCS-09` | Trilingual 18-Point Parity | Symmetrical 18 sections with dual reciprocal anchors (`sec-01`..`sec-18`) in EN, DE, and ES. |
-| `INV-SLA-10` | Open Source Governance & SLA | MIT License, § 521 BGB statutory notice, committed 48h security response SLA. |
+| `INV-SLA-10` | Open Source Governance & SLA | MIT License, § 521 BGB statutory notice, targeted 48h security response SLA. |
 
 ### 2. Plan D Local Development Workflow
 
@@ -117,9 +114,6 @@ This software is provided free of charge under German statutory gift and courtes
 ### 6. Security Policy & 48h Response SLA
 
 Please report security vulnerabilities confidentially to:
-- `security@file-bricks.org`
-- `security@open-bricks.org`
-- `support@lukasgeiger.com`
-- `lukas@open-bricks.org`
+- `kontakt@lukas-geiger-ai.de`
 
-We commit to an initial response within **48 hours** and a triage report within 5 days.
+We aim for an initial response within **48 hours** and a triage report within 5 days.

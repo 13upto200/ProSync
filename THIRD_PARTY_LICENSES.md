@@ -79,7 +79,7 @@ The following tools are utilized strictly for local development, code quality en
 | `INV-PLAT-07` | Cross-Platform Parity | Standardized 8-point smoke test suites for Linux and macOS execution parity. | `tests/test_platform_smoke_contract.py` | **VERIFIED** |
 | `INV-STORE-08` | Windows Store / MSIX Staging | Valid AppxManifest (`Geiger.ProSync`), Policy 10.1.3 compliant metadata, and verified tile asset dimensions. | `tests/test_store_materials.py`, `scripts/check_store_readiness.py` | **VERIFIED** |
 | `INV-DOCS-09` | Trilingual 18-Point Quick Navigation Parity | Symmetrical 18-point documentation parity across English (`README.md`), German (`README_de.md`), and Spanish (`README.es.md`) with reciprocal dual HTML anchors (`sec-01`..`sec-18`). | `tests/test_metadata.py`, `tests/test_i18n.py` | **VERIFIED** |
-| `INV-SLA-10` | Open Source Governance & SLA | MIT License, public GitHub issues, § 521 BGB Gefälligkeitsrecht, and committed 48h initial response / 5d triage security SLA. | `SECURITY.md`, `tests/test_metadata.py` | **VERIFIED** |
+| `INV-SLA-10` | Open Source Governance & SLA | MIT License, public GitHub issues, § 521 BGB Gefälligkeitsrecht, and targeted 48h initial response / 5d triage security SLA. | `SECURITY.md`, `tests/test_metadata.py` | **VERIFIED** |
 
 
 ---

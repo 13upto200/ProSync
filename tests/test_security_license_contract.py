@@ -44,7 +44,7 @@ def test_dependency_vulnerability_floors() -> None:
     assert 'minversion = "9.1.1"' in pyproject_text, "pyproject.toml pytest minversion must be >= 9.1.1"
 
     # Check author contact email
-    assert "support@lukasgeiger.com" in pyproject_text, "pyproject.toml must use official support email"
+    assert "kontakt@lukas-geiger-ai.de" in pyproject_text, "pyproject.toml must use official support email"
 
     # Toolchain requirements-dev.txt check
     req_dev = ROOT / "requirements-dev.txt"
@@ -153,11 +153,7 @@ def test_security_policy_bilingual_and_sla() -> None:
     assert "## English" in sec_text, "SECURITY.md must contain English section"
 
     # Contact addresses
-    assert "security@file-bricks.org" in sec_text, "SECURITY.md must list security@file-bricks.org"
-    assert "security@open-bricks.org" in sec_text, "SECURITY.md must list security@open-bricks.org"
-    assert "security@ellmos.ai" in sec_text, "SECURITY.md must list security@ellmos.ai"
-    assert "support@lukasgeiger.com" in sec_text, "SECURITY.md must list support@lukasgeiger.com"
-    assert "lukas@open-bricks.org" in sec_text, "SECURITY.md must list lukas@open-bricks.org"
+    assert "kontakt@lukas-geiger-ai.de" in sec_text, "SECURITY.md must list kontakt@lukas-geiger-ai.de"
 
     # Direct advisory link
     assert "security/advisories/new" in sec_text, "SECURITY.md must contain direct advisory drafting link"

@@ -12,16 +12,11 @@
 [![Version](https://img.shields.io/badge/Version-v3.2.0-blue?style=flat-square)](CHANGELOG.md)
 [![Plattform: Windows | Linux | macOS](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-blue?style=flat-square)](#10-installation--abhaengigkeiten)
 [![Python: 3.10 | 3.11 | 3.12 | 3.13](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue?style=flat-square)](pyproject.toml)
-[![Tests: 231 bestanden](https://img.shields.io/badge/Tests-231%20bestanden%20%7C%20100%25%20gr%C3%BCn-brightgreen?style=flat-square)](#sec-16)
-[![Datenschutz: 100% Lokal | Zero-Egress](https://img.shields.io/badge/Privacy-100%25%20Local%20%7C%20Zero--Egress-success?style=flat-square)](PRIVACY_POLICY.md)
+[![Privacy Policy](https://img.shields.io/badge/Privacy-Policy-blue.svg)](PRIVACY_POLICY.md)
 [![Sicherheit: RunAsInvoker](https://img.shields.io/badge/Security-RunAsInvoker%20%7C%20Non--Elevation-success?style=flat-square)](SECURITY.md)
-[![Sicherheits-SLA: 48h / 5d](https://img.shields.io/badge/Security%20SLA-48h%20Response%20%7C%205d%20Triage-blue?style=flat-square)](SECURITY.md)
-[![Level 1 SBOM: Verifiziert](https://img.shields.io/badge/Level%201%20SBOM-Verifiziert%20INV--LOCAL--01..INV--SLA--10-success?style=flat-square)](THIRD_PARTY_LICENSES.md)
-[![Drittanbieter: Geprüft](https://img.shields.io/badge/Third--Party-Audited%20SPDX-success?style=flat-square)](THIRD_PARTY_LICENSES.md)
 [![Ökosystem: file-bricks](https://img.shields.io/badge/Ecosystem-file--bricks-indigo?style=flat-square)](https://github.com/file-bricks)
 [![Dach: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple?style=flat-square)](https://github.com/open-bricks)
 [![Kontext: llms.txt](https://img.shields.io/badge/Context-llms.txt-teal?style=flat-square)](llms.txt)
-[![Geprüft: 2026-10-08](https://img.shields.io/badge/Gepr%C3%BCft-2026--10--08-blue?style=flat-square)](CHANGELOG.md)
 
 > [!NOTE]
 > **Abgrenzung / Disambiguation:** `file-bricks/ProSync` ist eine quelloffene Windows-Desktop- und Hintergrundanwendung auf Python-Basis (PySide6) für die lokale Datei- und Ordnersynchronisation mit automatischem SQLite-WAL-Datenbankschutz. Das Projekt steht in keiner Verbindung zu Enterprise-Datenbank-Replikationssoftware (wie z. B. Tibero ProSync) oder macOS-Synchronisationswerkzeugen Dritter.
@@ -35,7 +30,7 @@
 1. [Funktionen & Kernkompetenzen](#sec-01)
 2. [Systemarchitektur & Datenfluss](#sec-02)
 3. [Zielgruppen & Auffindbarkeit](#sec-03)
-4. [Vergleichsmatrix gegenüber Alternativen](#sec-04)
+4. [Eigenschaften im Überblick](#sec-04)
 5. [Duale Mermaid-Diagramme](#sec-05)
 6. [Governance & Laufzeit-Invarianten](#sec-06)
 7. [Synchronisationsmodi & Semantik](#sec-07)
@@ -174,19 +169,6 @@ ProSync trennt Benutzeroberfläche, Ablaufplanung, Datenbankintegritätsprüfung
   - *Schmerzpunkt:* Starre GUI-Programme ohne Scripting-Schnittstelle, die manuelle Klicks erfordern.
   - *Lösungsbeitrag von ProSync:* Vollständiges Headless-CLI (`--list`, `--run <id|name>`, `--all`, `--quiet`), bereinigtes Profil-Exportformat (`prosync-profile-v1.json`) und automatisierte Vertragstestsuiten.
 
-### High-Intent Suchbegriffe
-
-- *"datei synchronisation windows desktop app"*
-- *"pyside6 ordner backup synchronisieren"*
-- *"sqlite wal datenbank sicherung python"*
-- *"lokales backup tool ohne cloud zero egress"*
-- *"automatisches backup system tray windows"*
-- *"ordner spiegeln aktualisieren offline python"*
-- *"datenbank sicherung wal checkpoint konsistent"*
-- *"sftp backup synchronisation desktop open source"*
-- *"datenschutz backup synchronisation zero egress"*
-- *"dateimanager synchronisation file-bricks"*
-
 ---
 
 <a id="sec-04"></a>
@@ -196,20 +178,20 @@ ProSync trennt Benutzeroberfläche, Ablaufplanung, Datenbankintegritätsprüfung
 <a id="4-vergleichsmatrix-gegenueber-alternativen"></a>
 <a id="vergleichsmatrix-gegenueber-alternativen"></a>
 <a id="vergleichsmatrix"></a>
-## 4. Vergleichsmatrix gegenüber Alternativen
+## 4. Eigenschaften im Überblick
 
-| Technische Dimension / Invariante | ProSync (`file-bricks`) | FreeFileSync | Robocopy / Rsync | Syncthing | Kommerzielle Cloud-SaaS |
-|---|---|---|---|---|---|
-| **INV-LOCAL-01 Local-First & Zero-Egress** | **100% Lokal & Offline** | 100% Lokal | 100% Lokal | P2P-Netzwerk | Cloud-Relay / Telemetrie |
-| **INV-RUNAS-02 RunAsInvoker Benutzer-Modus** | **Strikte Standardrechte** | Nativer Installer | OS-Standard | User / Daemon | Systemdienst / Elevation |
-| **INV-WAL-03 SQLite WAL Checkpoint Schutz** | **Automatisch `PRAGMA wal_checkpoint`** | Keine (Raw Copy) | Keine (Raw Copy) | Keine (File Watcher) | Keine (Sperrfehler) |
-| **INV-INTEG-04 Atomare Bereitstellung & Ersatz** | **Staging `.tmp` Safe Replace** | Direkter Stream | Direkter Stream | Temp-Staging | Block-Upload-Staging |
-| **INV-SCHED-05 IANA-Zeitzonen-Planung** | **Integrierte IANA-Engine** | Windows Aufgabenplanung | Cron / Task Scheduler | Kontinuierlich | Cloud-Zeitplan |
-| **INV-PWA-06 Redigierter Offline-Begleiter** | **Export `prosync-profile-v1.json`** | Keine | Keine | Web-GUI (Localhost) | Web-Portal (Online) |
-| **INV-PLAT-07 Plattform-Smoke-Parität** | **Windows, Linux & macOS Matrix** | Windows, macOS, Linux | OS-spezifisch | Go Cross-Platform | Plattform-Apps |
-| **INV-STORE-08 Windows Store / MSIX Staging** | **AppxManifest & Policy 10.1.3** | Standalone Setup | Keine | Chocolatey / Scoop | Windows Store App |
-| **INV-DOCS-09 1:1 Zweisprachig & LLM-Index** | **18 Punkte DE/EN + `llms.txt`** | Englische Doku | Man-Pages / Doku | Englische Doku | Online-Hilfecenter |
-| **INV-SLA-10 Open-Source-Governance & SLA** | **MIT-Lizenz, 48h Response SLA** | GPL v3 | Proprietär / GPL | MPL 2.0 | Proprietär Kommerziell |
+| Technische Dimension / Invariante | ProSync (`file-bricks`) |
+|---|---|
+| **INV-LOCAL-01 Local-First & Zero-Egress** | **100% Lokal & Offline** |
+| **INV-RUNAS-02 RunAsInvoker Benutzer-Modus** | **Strikte Standardrechte** |
+| **INV-WAL-03 SQLite WAL Checkpoint Schutz** | **Automatisch `PRAGMA wal_checkpoint`** |
+| **INV-INTEG-04 Atomare Bereitstellung & Ersatz** | **Staging `.tmp` Safe Replace** |
+| **INV-SCHED-05 IANA-Zeitzonen-Planung** | **Integrierte IANA-Engine** |
+| **INV-PWA-06 Redigierter Offline-Begleiter** | **Export `prosync-profile-v1.json`** |
+| **INV-PLAT-07 Plattform-Smoke-Parität** | **Windows, Linux & macOS Matrix** |
+| **INV-STORE-08 Windows Store / MSIX Staging** | **AppxManifest & Policy 10.1.3** |
+| **INV-DOCS-09 1:1 Zweisprachig & LLM-Index** | **18 Punkte DE/EN + `llms.txt`** |
+| **INV-SLA-10 Open-Source-Governance & SLA** | **MIT-Lizenz, 48h Response SLA** |
 
 ---
 

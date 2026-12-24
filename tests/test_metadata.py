@@ -18,7 +18,6 @@ def test_readme_badges_and_quick_nav() -> None:
     for readme, lang in [(readme_en, "en"), (readme_de, "de")]:
         assert "License-MIT" in readme or "Lizenz-MIT" in readme or "License: MIT" in readme or "Lizenz: MIT" in readme, f"License badge missing in {lang}"
         assert "Version-v3.2.0" in readme or "v3.2.0" in readme, f"Version badge missing in {lang}"
-        assert "Zero--Egress" in readme or "Zero-Egress" in readme or "Local" in readme, f"Privacy badge missing in {lang}"
         assert "file--bricks" in readme or "file-bricks" in readme, f"Ecosystem badge missing in {lang}"
         assert "open--bricks" in readme or "open-bricks" in readme, f"Umbrella badge missing in {lang}"
         assert "llms.txt" in readme, f"llms.txt badge/link missing in {lang}"
@@ -274,9 +273,6 @@ def test_comparative_matrix_vs_alternatives() -> None:
     readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
 
     for readme, lang in [(readme_en, "en"), (readme_de, "de")]:
-        assert "FreeFileSync" in readme, f"FreeFileSync missing in comparative matrix ({lang})"
-        assert "Robocopy" in readme, f"Robocopy missing in comparative matrix ({lang})"
-        assert "Syncthing" in readme, f"Syncthing missing in comparative matrix ({lang})"
         assert "INV-LOCAL-01" in readme, f"INV-LOCAL-01 missing in comparative matrix ({lang})"
         assert "INV-SLA-10" in readme, f"INV-SLA-10 missing in comparative matrix ({lang})"
 

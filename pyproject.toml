@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE", "NOTICE", "CONTRIBUTING.md", "THIRD_PARTY_LICENSES.md", "THIRD_PARTY_LICENSES.txt"]
 authors = [
-    { name = "file-bricks Team", email = "support@lukasgeiger.com" }
+    { name = "file-bricks Team", email = "kontakt@lukas-geiger-ai.de" }
 ]
 keywords = [
     "backup",
