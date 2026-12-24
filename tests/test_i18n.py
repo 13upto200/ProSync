@@ -186,7 +186,7 @@ def test_readme_es_personas_matrix_and_mermaid():
     for p in ["[PERSONA-01]", "[PERSONA-02]", "[PERSONA-03]", "[PERSONA-04]"]:
         assert p in readme_es, f"Persona {p} missing in README.es.md"
 
-    for term in ["FreeFileSync", "Robocopy", "Syncthing", "INV-LOCAL-01", "INV-SLA-10"]:
+    for term in ["INV-LOCAL-01", "INV-SLA-10"]:
         assert term in readme_es, f"Term {term} missing in README.es.md"
 
     assert "```mermaid" in readme_es

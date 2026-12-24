@@ -1,5 +1,9 @@
 # Security Policy / Sicherheitsrichtlinie
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Deutsch
 
 ### Sicherheitsphilosophie & Leitlinien
@@ -28,11 +32,7 @@ Wenn Sie eine Sicherheitslücke oder ein kritisches Datenintegritätsproblem in 
    - Wählen Sie **Report a vulnerability**
    - Beschreiben Sie das Verhalten, Schritte zur Reproduktion und mögliche Auswirkungen
 2. **Direkter E-Mail-Kontakt:** Alternativ können Sie sich direkt an unser Sicherheitsteam wenden:
-   - `security@file-bricks.org`
-   - `security@open-bricks.org`
-   - `security@ellmos.ai`
-   - `support@lukasgeiger.com`
-   - `lukas@open-bricks.org`
+   - `kontakt@lukas-geiger-ai.de`
 
 Bitte öffnen Sie für Sicherheitslücken **keine öffentlichen Issues** und veröffentlichen Sie keine Pfade, Konfigurationsdaten oder vertrauliche Informationen.
 
@@ -70,11 +70,7 @@ If you discover a security vulnerability or critical data integrity issue in Pro
    - Click **Report a vulnerability**
    - Provide reproduction steps, affected environment, and potential impact
 2. **Direct Security Email:** Alternatively, email the security coordinators directly:
-   - `security@file-bricks.org`
-   - `security@open-bricks.org`
-   - `security@ellmos.ai`
-   - `support@lukasgeiger.com`
-   - `lukas@open-bricks.org`
+   - `kontakt@lukas-geiger-ai.de`
 
 Please **do not disclose vulnerabilities in public issues**.
 
